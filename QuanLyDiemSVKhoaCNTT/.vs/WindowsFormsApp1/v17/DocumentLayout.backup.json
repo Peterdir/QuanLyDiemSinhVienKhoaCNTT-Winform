@@ -1,0 +1,305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\data\\nam2hocky2\\hequantricsdl\\doancntt\\quanlydiemsvkhoacntt\\windowsformsapp1\\formgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formgiangvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formgiangvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formgiangvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formgiangvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\dallib\\giangviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|solutionrelative:dallib\\giangviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\dallib\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|solutionrelative:dallib\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\blllib\\sinhvienbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|solutionrelative:blllib\\sinhvienbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\blllib\\diembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|solutionrelative:blllib\\diembll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\dallib\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B0AB7C-D9EF-4978-9C81-CC38ECAE0C67}|DALLib\\DALLib.csproj|solutionrelative:dallib\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\blllib\\lophocbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|solutionrelative:blllib\\lophocbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\blllib\\giangvienbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE68716-3B39-4FDD-877B-F5A2CB6860D5}|BLLLib\\BLLLib.csproj|solutionrelative:blllib\\giangvienbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\chinhsuavaxoagiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\chinhsuavaxoagiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\chinhsuavaxoalophocphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\chinhsuavaxoalophocphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\windowsformsapp1\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7CCB137-6527-4F04-9E3A-3BAFFCCAC7AB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormGiangVien.Designer.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormGiangVien.Designer.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\FormGiangVien.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:32:21.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormGiangVien.resx",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormGiangVien.resx",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.resx",
+              "RelativeToolTip": "WindowsFormsApp1\\FormGiangVien.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-25T07:32:20.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormGiangVien.cs [Design]",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormGiangVien.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\FormGiangVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:25:27.301Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormGiangVien.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormGiangVien.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormGiangVien.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\FormGiangVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:25:23.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GiangVienDAL.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\GiangVienDAL.cs",
+              "RelativeDocumentMoniker": "DALLib\\GiangVienDAL.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\GiangVienDAL.cs",
+              "RelativeToolTip": "DALLib\\GiangVienDAL.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:42:49.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SinhVienBLL.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\SinhVienBLL.cs",
+              "RelativeDocumentMoniker": "BLLLib\\SinhVienBLL.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\SinhVienBLL.cs",
+              "RelativeToolTip": "BLLLib\\SinhVienBLL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:42:41.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Diem.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\Diem.cs",
+              "RelativeDocumentMoniker": "DALLib\\Diem.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\Diem.cs",
+              "RelativeToolTip": "DALLib\\Diem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:42:34.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:40:59.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LopHocBLL.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\LopHocBLL.cs",
+              "RelativeDocumentMoniker": "BLLLib\\LopHocBLL.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\LopHocBLL.cs",
+              "RelativeToolTip": "BLLLib\\LopHocBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:40:54.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GiangVienBLL.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\GiangVienBLL.cs",
+              "RelativeDocumentMoniker": "BLLLib\\GiangVienBLL.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\GiangVienBLL.cs",
+              "RelativeToolTip": "BLLLib\\GiangVienBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:40:53.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DiemBLL.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\DiemBLL.cs",
+              "RelativeDocumentMoniker": "BLLLib\\DiemBLL.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\BLLLib\\DiemBLL.cs",
+              "RelativeToolTip": "BLLLib\\DiemBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:40:52.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\App.config",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\App.config",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\App.config",
+              "RelativeToolTip": "WindowsFormsApp1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-22T10:40:33.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DALLib\\DatabaseHelper.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\DALLib\\DatabaseHelper.cs",
+              "RelativeToolTip": "DALLib\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:51:39.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormLogin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormLogin.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormLogin.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\FormLogin.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:50:19.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormLogin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormLogin.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormLogin.cs [Design]",
+              "RelativeToolTip": "..\\..\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:50:16.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChinhSuaVaXoaGiangVien.cs [Design]",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaGiangVien.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ChinhSuaVaXoaGiangVien.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaGiangVien.cs [Design]",
+              "RelativeToolTip": "..\\..\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaGiangVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:49:47.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChinhSuaVaXoaLopHocPhan.cs [Design]",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaLopHocPhan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ChinhSuaVaXoaLopHocPhan.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaLopHocPhan.cs [Design]",
+              "RelativeToolTip": "..\\..\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\ChinhSuaVaXoaLopHocPhan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:49:46.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\DoAnCNTT\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FormAdmin.cs",
+              "ToolTip": "D:\\data\\Nam2HocKy2\\HeQuanTriCSDL\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormAdmin.cs [Design]",
+              "RelativeToolTip": "..\\..\\BaoCaoCuoiKyNhom3\\QuanLyDiemSVKhoaCNTT\\WindowsFormsApp1\\FormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:49:29.788Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

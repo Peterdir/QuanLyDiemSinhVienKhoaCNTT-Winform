@@ -1,0 +1,243 @@
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\MM\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormBaoCao.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormBaoCao.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHoc.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSV.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\SinhVien.FormThongTinCaNhan.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHocPhan.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\SinhVien.frmStudent.resources
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\Subject\Hệ quản trị cơ sở dữ liệu\Đồ án\GhepFile\FileCuaNghia\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.FormGVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.Formlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.FormLophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.FormSVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.FormThemGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSVVaoLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\SinhVien.FormThongTinCaNhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\SinhVien.FormXemDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\SinhVien.frmStudent.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\MM\Summary (1)\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormBaoCao.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.FormGVadmin.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHoc.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.Formlophoc.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.FormLophocphan.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.FormSVadmin.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.FormThemGV.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophoc.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophocphan.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSVVaoLopHocPhan.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\ADMIN.FormThemSV.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\SinhVien.FormThongTinCaNhan.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\SinhVien.FormXemDiem.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\SinhVien.frmStudent.resources
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\MM\Summary (1)\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormAdmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLogin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\ADMIN.FormThemSVVaoLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaSinhVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.chinhsuavaxoalophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaSinhVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormAdmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormGVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLogin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormLophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormSVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormThemGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSVVaoLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormThemSVVaoLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormThongTinCaNhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormXemDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.frmStudent.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BLLLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\FontAwesome.Sharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\itextsharp.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BLLLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\bin\Debug\itextsharp.xml
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ChinhSuaVaXoaSinhVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormGiangVien.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormAdmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormGVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormIndanhsachSV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLogin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormLophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormLopHP.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormNhapDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormSVadmin.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormThemGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.Formthemlophocphan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormThemSVVaoLopHocPhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\ADMIN.FormThemSVVaoLopHoc.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormThongTinCaNhan.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FormTTGV.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.FormXemDiem.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\SinhVien.frmStudent.resources
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\data\Nam2HocKy2\HeQuanTriCSDL\BaoCaoCuoiKyNhom3\QuanLyDiemSVKhoaCNTT\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

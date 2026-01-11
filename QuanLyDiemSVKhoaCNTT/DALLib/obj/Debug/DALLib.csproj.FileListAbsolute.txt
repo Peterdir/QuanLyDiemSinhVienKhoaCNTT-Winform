@@ -1,0 +1,18 @@
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\obj\Debug\DALLib.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\obj\Debug\DALLib.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\obj\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\WindowsFormsApp1\DALLib\obj\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\bin\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\bin\Debug\DALLib.pdb
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\obj\Debug\DALLib.csproj.AssemblyReference.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\obj\Debug\DALLib.csproj.CoreCompileInputs.cache
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\obj\Debug\DALLib.dll
+D:\data\Nam2HocKy2\HeQuanTriCSDL\Summary\DALLib\obj\Debug\DALLib.pdb
+D:\MM\Summary (1)\DALLib\bin\Debug\DALLib.dll
+D:\MM\Summary (1)\DALLib\bin\Debug\DALLib.pdb
+D:\MM\Summary (1)\DALLib\obj\Debug\DALLib.csproj.AssemblyReference.cache
+D:\MM\Summary (1)\DALLib\obj\Debug\DALLib.csproj.CoreCompileInputs.cache
+D:\MM\Summary (1)\DALLib\obj\Debug\DALLib.dll
+D:\MM\Summary (1)\DALLib\obj\Debug\DALLib.pdb
